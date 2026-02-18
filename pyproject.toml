@@ -1,0 +1,8 @@
+[project]
+name = "my-todo-app"
+version = "0.1.0"
+description = "Simple To-Do app built with Streamlit"
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit"
+]
